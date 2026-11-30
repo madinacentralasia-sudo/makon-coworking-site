@@ -40,7 +40,12 @@ FAKTLAR = {
     ],
     'hasMap': 'https://yandex.uz/maps/org/233840017594/',
     'priceRange': '$250–$350',
-    'image': DOMAIN + 'assets/og-makon.png',
+    'image': [
+        DOMAIN + 'assets/makon-kovorking-toshkent.jpg',
+        DOMAIN + 'assets/galereya-zal-1.jpg',
+        DOMAIN + 'assets/galereya-kirish.jpg',
+        DOMAIN + 'assets/galereya-zal-2.jpg',
+    ],
     'logo': DOMAIN + 'assets/logo-makon.png',
 }
 

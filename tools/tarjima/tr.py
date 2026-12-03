@@ -380,4 +380,92 @@ T = [
  ("Условия членства →", "Membership terms →"),  # 373 kovorking-tanlash
 # SEO: bosh sahifa H1 (2026-11-28)
  ("Коворкинг · Ташкент, ул. Лашкарбеги, 11", "Coworking · 11 Lashkarbegi St, Tashkent"),  # 374 index
+# Maqola: turagent-bolish (2026-12-03)
+ (None, None),  # 375 turagent-bolish
+ (None, None),  # 376 turagent-bolish
+ (None, None),  # 377 turagent-bolish
+ (None, None),  # 378 turagent-bolish
+ (None, None),  # 379 turagent-bolish
+ (None, None),  # 380 turagent-bolish
+ ("Компьютерный класс в коворкинге Makon, Ташкент", "Computer classroom at Makon coworking, Tashkent"),  # 381 turagent-bolish
+ ("3 декабря 2026", "3 December 2026"),  # 382 turagent-bolish
+ ("Хотите стать турагентом, но нет офиса, клиентов и опыта?", "Want to become a travel agent but have no office, clients or experience?"),  # 383 turagent-bolish
+ ("5 ошибок, из-за которых новый агент теряет деньги, не продав ни одного тура, и как их обойти.", "5 mistakes that cost a new agent money before they sell a single tour, and how to avoid them."),  # 384 turagent-bolish
+ (None, None),  # 385 turagent-bolish
+ (None, None),  # 386 turagent-bolish
+ ("Хотите стать турагентом, но нет офиса, клиентов и опыта? — Makon", "Want to become a travel agent but have no office, clients or experience? — Makon"),  # 387 turagent-bolish
+ ("Что нужно, чтобы стать турагентом, а что не обязательно? 5 мест, где новый агент теряет деньги, не продав ни одного тура, и как их обойти.", "What do you need to become a travel agent, and what can you skip? 5 places where a new agent loses money before selling a single tour, and how to avoid them."),  # 388 turagent-bolish
+ (None, None),  # 389 turagent-bolish
+ (None, None),  # 390 turagent-bolish
+ (None, None),  # 391 turagent-bolish
+ (None, None),  # 392 turagent-bolish
+ (None, None),  # 393 turagent-bolish
+ (None, None),  # 394 turagent-bolish
+ ("Тот, кто хочет прийти в туризм, обычно упирается в три вещи: офис, клиенты и опыт. Многие пытаются решить всё это в первый же день за свои деньги и", "Anyone getting into tourism usually runs into three things: an office, clients and experience. Many try to sort them all out on day one with their own money and"),  # 395 turagent-bolish
+ ("теряют деньги, не продав ни одного тура", "lose money before selling a single tour"),  # 396 turagent-bolish
+ ("Эта статья для тех, кто думает стать турагентом: для тех, кто хочет открыть своё агентство, продавать туры знакомым или найти дополнительный доход, не уходя с основной работы.", "This article is for anyone thinking about becoming a travel agent: people who want to open their own agency, sell tours to friends and acquaintances, or earn extra income alongside their main job."),  # 397 turagent-bolish
+ ("За каждым препятствием стоит один вопрос. Ниже мы собрали эти 5 вопросов и", "Behind every obstacle there is a question. Below we have collected those 5 questions and"),  # 398 turagent-bolish
+ ("5 ошибок, на которых теряют больше всего денег", "the 5 mistakes that cost the most money"),  # 399 turagent-bolish
+ ("— и для каждой показали более дешёвый путь.", "— and for each one we show a cheaper way."),  # 400 turagent-bolish
+ ("Ошибка 1", "Mistake 1"),  # 401 turagent-bolish
+ ("«Без офиса клиенты мне поверят?»", "\"Will clients trust me without an office?\""),  # 402 turagent-bolish
+ ("Ошибка:", "Mistake:"),  # 403 turagent-bolish
+ ("начинать с аренды офиса.", "starting with an office lease."),  # 404 turagent-bolish
+ ("Из-за этого вопроса многие первым делом ищут офис.", "Because of this question, many people start by looking for an office."),  # 405 turagent-bolish
+ ("Деньги уходят на предоплату, мебель и технику, хотя ещё не продано ни одного тура.", "Money goes on prepayment, furniture and equipment, even though not a single tour has been sold yet."),  # 406 turagent-bolish
+ ("Пока придут клиенты, могут пройти месяцы, а аренду нужно платить каждый месяц.", "Months can pass before clients arrive, while the rent is due every month."),  # 407 turagent-bolish
+ ("Есть готовое рабочее место: постоянный стол, компьютер, Wi-Fi, принтер и переговорная. Makon находится в центре Ташкента, в 2 минутах пешком от метро «Хамид Олимжон», поэтому клиента можно спокойно пригласить сюда.", "There is a ready workspace: a dedicated desk, computer, Wi-Fi, printer and a meeting room. Makon is in central Tashkent, a 2-minute walk from Hamid Olimjon metro station, so you can comfortably invite clients here."),  # 408 turagent-bolish
+ ("А выпускники курса, пока не начнут получать доход, платят за аренду согласованную сумму.", "Course graduates pay an agreed amount of rent until they start earning."),  # 409 turagent-bolish
+ ("Ошибка 2", "Mistake 2"),  # 410 turagent-bolish
+ ("«Если не получу лицензию, меня не оштрафуют?»", "\"Won't I be fined if I don't get a licence?\""),  # 411 turagent-bolish
+ ("следовать устаревшему совету и тратить время и деньги на документы.", "following outdated advice and spending time and money on paperwork."),  # 412 turagent-bolish
+ ("Многие до сих пор думают, что турагенту нужна лицензия, и тратят на неё время и деньги. Но правила изменились.", "Many people still think a travel agent needs a licence and spend time and money on it. But the rules have changed."),  # 413 turagent-bolish
+ (None, None),  # 414 turagent-bolish
+ ("С этого дня для турагентской деятельности", "Since this date, the"),  # 415 turagent-bolish
+ ("требование лицензии отменено", "licence requirement for travel agency activity has been abolished"),  # 416 turagent-bolish
+ (". Вместо лицензии подаётся уведомление о начале деятельности.", ". Instead, you send a notice that you have started the activity."),  # 417 turagent-bolish
+ ("Источник:", "Source:"),  # 418 turagent-bolish
+ ("Комитет по туризму, gov.uz", "Tourism Committee, gov.uz"),  # 419 turagent-bolish
+ ("Тариф «Для турагентов» включает финансовые, юридические и организационные услуги. С документами вы не остаётесь один на один.", "The For travel agents plan includes financial, legal and organisational services. You don't handle the paperwork on your own."),  # 420 turagent-bolish
+ ("Ошибка 3", "Mistake 3"),  # 421 turagent-bolish
+ ("«Где найти первого клиента?»", "\"Where do I find my first client?\""),  # 422 turagent-bolish
+ ("«покупать» первого клиента через рекламу.", "\"buying\" your first client through advertising."),  # 423 turagent-bolish
+ ("Обычный ответ — реклама. Но реклама без опыта чаще приводит любопытных, а не покупателей.", "The usual answer is advertising. But ads run without experience tend to bring in the curious, not buyers."),  # 424 turagent-bolish
+ ("Бюджет может закончиться раньше первой продажи.", "The budget can run out before the first sale."),  # 425 turagent-bolish
+ ("В тарифе «Для турагентов» ($350 в месяц)", "On the For travel agents plan ($350 a month),"),  # 426 turagent-bolish
+ ("выдаются готовые заказы", "you get ready client requests"),  # 427 turagent-bolish
+ ("и обучение работе с ними. Результат при этом зависит от вашего умения продавать, и мы говорим об этом честно.", "and training on how to work with them. The result still depends on your sales skills, and we say so openly."),  # 428 turagent-bolish
+ ("Ошибка 4", "Mistake 4"),  # 429 turagent-bolish
+ ("«Где брать туры, чтобы оставалась прибыль?»", "\"Where do I source tours so I still make a profit?\""),  # 430 turagent-bolish
+ ("работать, не зная систем бронирования и туроператоров.", "working without knowing the booking systems and tour operators."),  # 431 turagent-bolish
+ ("Агент, который не знает, где и как брать туры, покупает их дороже или ошибается при бронировании.", "An agent who doesn't know where and how to source tours pays more for them or makes booking mistakes."),  # 432 turagent-bolish
+ ("Такие ошибки съедают прибыль.", "Mistakes like these eat into your profit."),  # 433 turagent-bolish
+ ("Есть доступ к системам бронирования.", "There is access to booking systems."),  # 434 turagent-bolish
+ ("Ошибка 5", "Mistake 5"),  # 435 turagent-bolish
+ ("«Обязательно ли учиться? Научусь в процессе!»", "\"Do I really need to study? I'll learn on the job!\""),  # 436 turagent-bolish
+ ("начинать без обучения.", "starting without training."),  # 437 turagent-bolish
+ ("Учиться в процессе можно, но в туризме за каждую ошибку платит клиент.", "You can learn on the job, but in tourism the client pays for every mistake."),  # 438 turagent-bolish
+ ("Неправильно подобранный тур — это недовольный клиент и возврат денег.", "A badly chosen tour means an unhappy client and a refund."),  # 439 turagent-bolish
+ ("Из-за одного неудачного опыта можно потерять сразу несколько будущих клиентов.", "One bad experience can cost you several future clients."),  # 440 turagent-bolish
+ ("Решение", "The solution"),  # 441 turagent-bolish
+ ("«Курс туризма и турагентского дела». Занятия проходят на узбекском языке, в группах по 8 человек. Практика — в настоящих системах бронирования, в конце курса выдаётся сертификат. Подробнее:", "The Tourism and Travel Agency Course. Classes are in Uzbek, in groups of 8. Practice takes place in real booking systems, and you receive a certificate at the end of the course. More at:"),  # 442 turagent-bolish
+ (None, None),  # 443 turagent-bolish
+ ("Что вы потеряете в худшем случае?", "What do you lose in the worst case?"),  # 444 turagent-bolish
+ ("Не больше месячной аренды.", "No more than one month's rent."),  # 445 turagent-bolish
+ ("Главный страх в начале турагентской работы — потерять деньги. В Makon этот риск ограничен заранее: если выпускник курса решит не продолжать, он потеряет не больше месячной аренды. Сравните это с деньгами, которые уходят на офис, мебель и рекламу.", "The main fear when starting out as a travel agent is losing money. At Makon this risk is capped in advance: if a course graduate decides not to continue, they lose no more than one month's rent. Compare that with the money that goes on an office, furniture and advertising."),  # 446 turagent-bolish
+ ("Коротко: три препятствия и их решение", "In short: three obstacles and how to solve them"),  # 447 turagent-bolish
+ ("Препятствие", "Obstacle"),  # 448 turagent-bolish
+ ("Обычный путь", "The usual way"),  # 449 turagent-bolish
+ ("Офис", "Office"),  # 450 turagent-bolish
+ ("Аренда, предоплата, мебель", "Rent, prepayment, furniture"),  # 451 turagent-bolish
+ ("Готовое рабочее место в центре", "A ready workspace in the centre"),  # 452 turagent-bolish
+ ("Клиенты", "Clients"),  # 453 turagent-bolish
+ ("Деньги на рекламу", "Money spent on ads"),  # 454 turagent-bolish
+ ("Опыт", "Experience"),  # 455 turagent-bolish
+ ("Ошибки и возвраты денег", "Mistakes and refunds"),  # 456 turagent-bolish
+ ("Курс и системы бронирования", "The course and booking systems"),  # 457 turagent-bolish
+ ("Приходите, поговорим", "Come and talk to us"),  # 458 turagent-bolish
+ ("Вместе определим, какой путь подходит именно вам.", "Let's work out together which path suits you."),  # 459 turagent-bolish
+ ("Приходите в Makon", "Visit Makon"),  # 460 turagent-bolish
+ (". Адрес: Ташкент, ул. Лашкарбеги, 11, Akay City, 2-й этаж.", ". Address: 11 Lashkarbegi St, Akay City, 2nd floor, Tashkent."),  # 461 turagent-bolish
 ]

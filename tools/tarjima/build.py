@@ -19,7 +19,8 @@ for s, (ru, en) in zip(STR, T):
 
 PAGES = ['index.html', 'makon.html', 'galereya.html', 'azolik.html',
          'rezidentlar.html', 'hayot.html', 'aloqa.html', 'rahmat.html',
-         'maqola-syomka-19-noyabr.html', 'kovorking-tanlash.html']
+         'maqola-syomka-19-noyabr.html', 'kovorking-tanlash.html',
+         'turagent-bolish.html']
 DOMAIN = 'https://makoncoworking.uz/'
 LANGS = ['uz', 'ru', 'en']
 LABEL = {'uz': 'Til', 'ru': 'Язык', 'en': 'Language'}
@@ -118,6 +119,17 @@ def build_lang(src, lang, page):
             src = re.sub(r'Makon (<span[^>]*>)hayotida(</span>)', r'Жизнь \1Makon\2', src)
         else:
             src = re.sub(r'Makon (<span[^>]*>)hayotida(</span>)', r'Life at \1Makon\2', src)
+    if page == 'turagent-bolish.html':
+        C = r'<span style="color:#B4572F">%s</span>'
+        if lang == 'ru':
+            h1 = "Хотите стать турагентом, но нет " + C % 'офиса' + ", " + C % 'клиентов' + " и " + C % 'опыта' + "?"
+            lab, th = 'В Makon', 'С Makon'
+        else:
+            h1 = "Want to become a travel agent but have no " + C % 'office' + ", " + C % 'clients' + " or " + C % 'experience' + "?"
+            lab, th = 'At Makon', 'With Makon'
+        src = re.sub(r'(<h1 [^>]*>)Turagent bo\'lmoqchisiz, lekin .*?(</h1>)', lambda mo: mo.group(1) + h1 + mo.group(2), src, count=1, flags=re.S)
+        src = src.replace('<span class="t">Makonda</span>', '<span class="t">%s</span>' % lab)
+        src = src.replace('<th>Makon bilan</th>', '<th>%s</th>' % th)
     src = translate(src, lang)
     src = src.replace('<html lang="uz">', '<html lang="%s">' % lang, 1)
     src = re.sub(r'<meta property="og:url" content="[^"]*">',

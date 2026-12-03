@@ -198,6 +198,19 @@ MAQOLALAR = {
                "Why does a cheap coworking space end up costing more? 7 common mistakes when choosing a coworking space "
                "in Tashkent, simple maths and clear answers using Makon as an example."),
     },
+    'turagent-bolish.html': {
+        'date': '2026-12-03',
+        'image': DOMAIN + 'assets/galereya-zal-1.jpg',
+        'uz': ("Turagent bo'lmoqchisiz, lekin ofis, mijoz va tajriba yo'qmi?",
+               "Turagent bo'lish uchun nima kerak va nima shart emas? Yangi agent birorta ham tur sotmasdan "
+               "pul yo'qotadigan 5 joy va ularni chetlab o'tish yo'li."),
+        'ru': ("Хотите стать турагентом, но нет офиса, клиентов и опыта?",
+               "Что нужно, чтобы стать турагентом, а что не обязательно? 5 мест, где новый агент теряет деньги, "
+               "не продав ни одного тура, и как их обойти."),
+        'en': ("Want to become a travel agent but have no office, clients or experience?",
+               "What do you need to become a travel agent, and what can you skip? 5 places where a new agent loses "
+               "money before selling a single tour, and how to avoid them."),
+    },
 }
 
 

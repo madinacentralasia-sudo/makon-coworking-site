@@ -163,7 +163,7 @@ T = [
  ("Что входит в стоимость?", "What's included?"),  # 159
  ('Своё постоянное рабочее место, компьютеры, Wi-Fi, бесплатный принтер, бесплатный личный шкафчик и книги для резидентов.', 'Your own dedicated desk, computers, Wi-Fi, a free printer, a free personal locker and books for residents.'),  # 160
  ("Что ещё есть в тарифе для турагентов?", "What else does the travel agent plan include?"),  # 161
- ("Все возможности резидентов, лицензия для работы, финансовые, юридические и организационные услуги, а также готовые заказы. Вы работаете из Makon, не открывая свой офис.", "Everything residents get, plus a licence to operate, financial, legal and organisational services, and ready client requests. You work from Makon without opening an office."),  # 162
+ ("Все возможности резидентов, работа с лицензированным туроператором, финансовые, юридические и организационные услуги, а также готовые заказы. Вы работаете из Makon, не открывая свой офис.", "Everything residents get, plus work with a licensed tour operator, financial, legal and organisational services, and ready client requests. You work from Makon without opening an office."),  # 162
  ("Для тех, у кого есть своё дело и кто хочет расти: студентов, таргетологов, фрилансеров, предпринимателей и турагентов.", "For people who have their own work and want to grow: students, targeting specialists, freelancers, entrepreneurs and travel agents."),  # 163
  ("Как оплатить?", "How do I pay?"),  # 164
  ("Только по QR-коду (UzQR) в приложении вашего банка. Наличные не принимаются.", "By QR code (UzQR) only, in your banking app. Cash is not accepted."),  # 165
@@ -373,7 +373,7 @@ T = [
  ("Цена", "Price"),  # 366 kovorking-tanlash
  ("$250 / мес; для турагентов $350 / мес", "$250 / month; $350 / month for travel agents"),  # 367 kovorking-tanlash
  ("QR-код (UzQR), наличные не принимаются", "QR code (UzQR); cash is not accepted"),  # 368 kovorking-tanlash
- ("Тариф для турагентов, помимо всех возможностей резидентов, включает лицензию для работы, финансовые, юридические и организационные услуги, а также готовые заказы. Агент работает из Makon, не открывая собственный офис.", "Beyond everything residents get, the travel agent plan includes a licence to operate, financial, legal and organisational services, and ready client requests. Agents work from Makon without opening their own office."),  # 369 kovorking-tanlash
+ ("Тариф для турагентов, помимо всех возможностей резидентов, включает работу с лицензированным туроператором, финансовые, юридические и организационные услуги, а также готовые заказы. Агент работает из Makon, не открывая собственный офис.", "Beyond everything residents get, the travel agent plan includes work with a licensed tour operator, financial, legal and organisational services, and ready client requests. Agents work from Makon without opening their own office."),  # 369 kovorking-tanlash
  ("Убедитесь сами", "See for yourself"),  # 370 kovorking-tanlash
  ("Текст и фото всего не покажут. Посидите в кресле, проверьте интернет, засеките, сколько времени уходит на дорогу. Заранее", "Words and photos do not show everything. Sit in the chair, test the internet, time your commute. Book"),  # 371 kovorking-tanlash
  ("запишитесь на визит", "a visit in advance"),  # 372 kovorking-tanlash

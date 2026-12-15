@@ -62,7 +62,7 @@ TIL = {
             ('Makon rezidentlari uchun', '250',
              "Oylik a'zolik: doimiy ish joyi, kompyuterlar, Wi-Fi, bepul printer, bepul shaxsiy shkaf, kitoblar."),
             ('Turagentlar uchun', '350',
-             "Oylik a'zolik: rezidentlarning barcha imkoniyatlari, faoliyat uchun litsenziya, moliyaviy, "
+             "Oylik a'zolik: rezidentlarning barcha imkoniyatlari, litsenziyali turoperator bilan ishlash, moliyaviy, "
              "huquqiy va tashkiliy xizmatlar, tayyor buyurtmalar."),
         ],
         'galereya': ("Makon fotogalereyasi: Toshkent markazidagi kovorkingning ish zali, kofe burchagi, "
@@ -81,7 +81,7 @@ TIL = {
              'Ежемесячное членство: постоянное рабочее место, компьютеры, Wi-Fi, бесплатный принтер, '
              'бесплатный личный шкафчик, книги.'),
             ('Для турагентов', '350',
-             'Ежемесячное членство: все возможности резидентов, лицензия для работы, финансовые, '
+             'Ежемесячное членство: все возможности резидентов, работа с лицензированным туроператором, финансовые, '
              'юридические и организационные услуги, готовые заказы.'),
         ],
         'galereya': ('Фотогалерея Makon: рабочий зал, кофейный уголок, книжная полка и другие места '
@@ -98,7 +98,7 @@ TIL = {
             ('For Makon residents', '250',
              'Monthly membership: a dedicated desk, computers, Wi-Fi, a free printer, a free personal locker, books.'),
             ('For travel agents', '350',
-             'Monthly membership: everything residents get, a licence to operate, financial, legal and '
+             'Monthly membership: everything residents get, work with a licensed tour operator, financial, legal and '
              'organisational services, ready client requests.'),
         ],
         'galereya': ('Makon photo gallery: the work hall, coffee corner, bookshelf and other spaces of a '

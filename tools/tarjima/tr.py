@@ -100,7 +100,7 @@ T = [
  ('Спокойная атмосфера, компьютеры, Wi-Fi, принтер, шкафчик, кофе и книги.', 'A calm setting, computers, Wi-Fi, printer, locker, coffee and books.'),  # 96
  ("Постоянно закреплённое рабочее место", "A permanently assigned desk"),  # 97
  ("Свой стол, за которым вы принимаете клиентов.", "Your own desk for meeting clients."),  # 98
- ("Лицензия для работы", "A licence to operate"),  # 99
+ ("Работаете с лицензированным туроператором", "You work with a licensed tour operator"),  # 99
  ("Начинаете работать сразу и на законных основаниях.", "You start right away, on a legal basis."),  # 100
  ("Финансовые, юридические и организационные услуги", "Financial, legal and organisational services"),  # 101
  ("С документами и расчётами вы не остаётесь один на один.", "You're not left alone with paperwork and accounts."),  # 102

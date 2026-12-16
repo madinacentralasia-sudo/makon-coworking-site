@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # Tarjimalar: strings.json tartibida (0..317). Har bir qator: (ru, en). None = o'zgarmaydi.
 T = [
- ("Makon Coworking — коворкинг в центре Ташкента", "Makon Coworking — a coworking space in central Tashkent"),  # 0
+ ("Коворкинг в Ташкенте, в центре города — Makon Coworking", "Makon Coworking — a coworking space in central Tashkent"),  # 0
  ("Makon — коворкинг в центре Ташкента, ул. Лашкарбеги, 11. Своё постоянное рабочее место, спокойная атмосфера. $250 / мес, для турагентов — $350 / мес.", "Makon — a coworking space in central Tashkent, 11 Lashkarbegi St. Your own dedicated desk in a calm setting. $250 / month, travel agents $350 / month."),  # 1
  (None, None),  # 2 makon
  (None, None),  # 3 .
@@ -16,7 +16,7 @@ T = [
  ("Ташкент, улица Лашкарбеги, 11", "11 Lashkarbegi Street, Tashkent"),  # 12
  ("Место, достойное", "A workspace worthy"),  # 13
  ("вашей работы.", "of your work."),  # 14
- ("В центре Ташкента, в 2 минутах от метро — ваше постоянное рабочее место, спокойная атмосфера и соседи, у которых есть своё дело.", "In the heart of Tashkent, 2 minutes from the metro — your own dedicated desk, a quiet setting and neighbours who have work of their own."),  # 15
+ ("Коворкинг в центре Ташкента, в 2 минутах от метро — ваше постоянное рабочее место, спокойная атмосфера и соседи, у которых есть своё дело.", "A coworking space in the heart of Tashkent, 2 minutes from the metro — your own dedicated desk, a quiet setting and neighbours who have work of their own."),  # 15
  ("Посетить Makon", "Visit Makon"),  # 16
  ("Цены на членство", "Membership prices"),  # 17
  (None, None),  # 18 makon.
@@ -83,7 +83,7 @@ T = [
  ("С хорошим настроением", "In a good mood"),  # 79
  ("Каждый день вы уходите из Makon с хорошими впечатлениями.", "You leave Makon every day with a good feeling."),  # 80
  ("Станьте резидентом Makon", "Become a Makon resident"),  # 81
- ("Каждому резиденту выделяется своё постоянное место. Количество мест ограничено — 15.", "Every resident gets their own dedicated desk. Places are limited — 15 in total."),  # 82
+ ("В коворкинге Makon каждому резиденту выделяется своё постоянное место. Количество мест ограничено — 15.", "At Makon coworking, every resident gets their own dedicated desk. Places are limited — 15 in total."),  # 82
  ("Для резидентов Makon", "For Makon residents"),  # 83
  ("Для тех, у кого есть своё дело и кому нужно удобное, спокойное рабочее место.", "For people who have their own work and need a comfortable, quiet place to do it."),  # 84
  (None, None),  # 85 $250
@@ -154,11 +154,11 @@ T = [
  ("Вопросы", "Questions"),  # 150
  ("Частые вопросы", "Frequently asked questions"),  # 151
  ("Задать вопрос", "Ask a question"),  # 152
- ("Где находится Makon?", "Where is Makon?"),  # 153
+ ("Где находится коворкинг Makon?", "Where is Makon coworking?"),  # 153
  ("Ташкент, улица Лашкарбеги, 11, жилой комплекс Akai City. 2 минуты пешком от станции метро «Хамид Олимджан», есть парковка.", "11 Lashkarbegi Street, Tashkent, in the Akai City residential complex. A 2-minute walk from Hamid Olimjon metro station, with parking."),  # 154
  ("Какие часы работы?", "What are the opening hours?"),  # 155
  ("Каждый день, кроме воскресенья, с 10:00 до 19:00.", "Every day except Sunday, from 10:00 to 19:00."),  # 156
- ("Сколько стоит членство?", "How much is membership?"),  # 157
+ ("Сколько стоит членство в коворкинге?", "How much is the coworking membership?"),  # 157
  ("Для резидентов Makon — $250 в месяц, для турагентов — $350 в месяц.", "For Makon residents — $250 a month, for travel agents — $350 a month."),  # 158
  ("Что входит в стоимость?", "What's included?"),  # 159
  ('Своё постоянное рабочее место, компьютеры, Wi-Fi, бесплатный принтер, бесплатный личный шкафчик и книги для резидентов.', 'Your own dedicated desk, computers, Wi-Fi, a free printer, a free personal locker and books for residents.'),  # 160
@@ -203,7 +203,7 @@ T = [
  ("Чтобы продлить членство, оплату нужно внести не позднее чем за 1 день до окончания срока.", "To extend your membership, pay at least 1 day before your current term ends."),  # 199
  ("Ташкент, улица Лашкарбеги, 11 ·", "11 Lashkarbegi Street, Tashkent ·"),  # 200
  (None, None),  # 201 ·
- ("О пространстве — Makon Coworking", "About — Makon Coworking"),  # 202
+ ("О Makon — коворкинг в центре Ташкента", "About Makon — a coworking space in central Tashkent"),  # 202
  ("О Makon: коворкинг в центре Ташкента, в 2 минутах от метро «Хамид Олимджан». 15 постоянных рабочих мест, Wi-Fi, принтер, личный шкафчик и парковка.", "About Makon: a coworking space in central Tashkent, 2 minutes from Hamid Olimjon metro. 15 dedicated desks, Wi-Fi, a printer, personal lockers and parking."),  # 203
  ("Главная", "Home"),  # 204
  (None, None),  # 205 /
@@ -231,11 +231,11 @@ T = [
  ("Оплата вносится не позднее чем за 1 день до окончания срока.", "Payment is made at least 1 day before the term ends."),  # 227
  ("улица Лашкарбеги, 11 · 10:00–19:00, кроме воскресенья", "11 Lashkarbegi Street · 10:00–19:00, except Sunday"),  # 228
  ("Записаться на визит", "Book a visit"),  # 229
- ("Фотогалерея — Makon Coworking", "Gallery — Makon Coworking"),  # 230
+ ("Фото коворкинга Makon в Ташкенте", "Photos of Makon coworking space in Tashkent"),  # 230
  ("в фотографиях", "in photos"),  # 231
- ("Makon изнутри — рабочий зал, кофейный уголок, книжная полка и другие места.", "Inside Makon — the work hall, coffee corner, bookshelf and more."),  # 232
+ ("Коворкинг Makon изнутри — рабочий зал, кофейный уголок, книжная полка и другие места.", "Inside Makon coworking — the work hall, coffee corner, bookshelf and more."),  # 232
  ("Больше фото и видео — в Instagram:", "More photos and videos on Instagram:"),  # 233
- ("Членство — Makon Coworking", "Membership — Makon Coworking"),  # 234
+ ("Цены на коворкинг в Ташкенте — членство Makon Coworking", "Coworking prices in Tashkent — Makon Coworking membership"),  # 234
  ("Цены на членство в Makon: для резидентов $250/мес, для турагентов $350/мес. У каждого резидента своё постоянное место. Всего 15 мест.", "Makon membership prices: $250/month for residents, $350/month for travel agents. Every resident gets a dedicated desk. 15 desks in total."),  # 235
  ("Станьте резидентом", "Become a"),  # 236
  ("Makon", "Makon resident"),  # 237
@@ -275,11 +275,11 @@ T = [
  ("Первые статьи скоро", "First articles coming soon"),  # 271
  ("Здесь мы будем писать о событиях, встречах и новостях Makon.", "Here we'll write about events, meetups and news at Makon."),  # 272
  ("Следите за нами в Instagram", "Follow us on Instagram"),  # 273
- ("Контакты — Makon Coworking", "Contact — Makon Coworking"),  # 274
+ ("Адрес и телефон коворкинга Makon в Ташкенте", "Makon coworking address and phone — Tashkent"),  # 274
  ("Контакты Makon: Ташкент, улица Лашкарбеги, 11. Тел.: +998 99 070 44 41, +998 95 747 44 41. Часы работы 10:00–19:00, кроме воскресенья. Запишитесь на визит.", "Contact Makon: 11 Lashkarbegi Street, Tashkent. Phone: +998 99 070 44 41, +998 95 747 44 41. Open 10:00–19:00, closed on Sundays. Book a visit."),  # 275
  ("Приходите.", "Come and see."),  # 276
  ("Почувствуйте разницу.", "Feel the difference."),  # 277
- ("Приходите в Makon или оставьте заявку — мы с вами свяжемся.", "Visit Makon or leave a request — we'll get in touch with you."),  # 278
+ ("Приходите в коворкинг Makon в центре Ташкента или оставьте заявку — мы с вами свяжемся.", "Visit Makon coworking in central Tashkent or leave a request — we'll get in touch with you."),  # 278
  ("Ваша заявка дойдёт до нас, и мы с вами свяжемся.", "Your request will reach us and we'll get in touch."),  # 279
  ("Спасибо — Makon Coworking", "Thank you — Makon Coworking"),  # 280
  ("Спасибо — Makon, улица Лашкарбеги, 11. Своё постоянное рабочее место, спокойная атмосфера, кофе и книги. Членство: $250 / мес, для турагентов — $350 / мес.", "Thank you — Makon, 11 Lashkarbegi Street. Your own dedicated desk, a calm atmosphere, coffee and books. Membership: $250 / month, for travel agents $350 / month."),  # 281
